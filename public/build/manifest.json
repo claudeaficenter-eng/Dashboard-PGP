@@ -1,0 +1,23 @@
+{
+  "resources/css/app.css": {
+    "file": "assets/app-C3Ug3QyW.css",
+    "src": "resources/css/app.css",
+    "isEntry": true
+  },
+  "resources/fonts/google-sans-latin-variable.woff2": {
+    "file": "assets/google-sans-latin-variable-ahIF59un.woff2",
+    "src": "resources/fonts/google-sans-latin-variable.woff2"
+  },
+  "resources/fonts/source-code-pro-latin-400-normal.woff2": {
+    "file": "assets/source-code-pro-latin-400-normal-DEXWLoHG.woff2",
+    "src": "resources/fonts/source-code-pro-latin-400-normal.woff2"
+  },
+  "resources/fonts/source-code-pro-latin-500-normal.woff2": {
+    "file": "assets/source-code-pro-latin-500-normal-DrRT_DWv.woff2",
+    "src": "resources/fonts/source-code-pro-latin-500-normal.woff2"
+  },
+  "resources/fonts/source-code-pro-latin-600-normal.woff2": {
+    "file": "assets/source-code-pro-latin-600-normal-DVVSlvOB.woff2",
+    "src": "resources/fonts/source-code-pro-latin-600-normal.woff2"
+  }
+}
